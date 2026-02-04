@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <title>Async await</title>
+  </head>
+  <body>
+    <script type="module">
+      const response = await fetch('https://api.github.com/users/mayconbalves/repos?per_page=50')
+      console.log(response)
+
+      const data = await response.json()
+      console.log(data)
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Async await Error</title>
+</head>
+<body>
+
+<script type="module">
+  try {
+    const response = await fetch('https://api.github.com/users/mayconbalves/repos?per_page=50')
+    const data = await response.json()
+
+    console.log(data)
+  } catch (err) {
+    console.error('Ops', err)
+  }
+</script>
+
+</body>
+</html>
